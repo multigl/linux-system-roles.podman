@@ -200,7 +200,7 @@
 
 - name: Manage selinux for specified ports
   include_role:
-    name: linux-system-roles.firewall
+    name: linux-system-roles.selinux
   vars:
     selinux_ports: "{{ podman_selinux_ports }}"
   when: podman_selinux_ports | length > 0
